@@ -1,16 +1,62 @@
-## Hi there 👋
+# Hi there 👋 I'm Jatin Garg
 
-<!--
-**jatin26garg/jatin26garg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 About Me
+I'm a **B.Tech 2nd year student** at **Thapar Institute of Technology**, passionate about technology and problem-solving. I'm currently exploring full-stack development, data structures, Agentic-Ai and open-source contributions.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Skills
+
+### Languages
+- **Programming:**  Python, C++, JavaScript, typescript
+- **Web:** HTML, CSS, JavaScript, React , typescript
+- **Databases:** SQL, MongoDB, chromaDb, Qdrant
+
+### Agentic-Ai & Backend
+- **LLM Frameworks:** LangChain, LLMs (OpenAI, Claude, Hugging Face, ollama)
+- **RAG Technology:** Vector Databases , Embeddings , chunking
+- **PDF Processing:** PyPDF2, pdfplumber, LangChain Document Loaders
+- **Database:** chromaDb, Qdrant
+
+### Tools & Technologies
+- Git & GitHub
+- VS Code, 
+- Node.js, Express.js , Next.js
+- Python (FastAPI)
+
+---
+
+## 🚀 What I'm Currently Working On
+- 📚 Strengthening DSA and competitive programming concepts
+- 🌐 Building web projects with React and Node.js
+- 🔗 Contributing to open-source projects
+- 💡 Learning full-stack development
+- Building RAG applications
+
+---
+
+
+## 🎯 Goals
+- Master full-stack web development
+- Build 5+ impactful projects by end of 2nd year
+- Contribute regularly to open-source
+- Secure an internship in a tech company
+- Learn a Lot in Agentic-Ai and Applied Ai
+
+---
+
+## 📫 Get in Touch
+- **Email:** [jatin26garg@gmail.com]
+- **LinkedIn:** [www.linkedin.com/in/jatin-garg-8b464a379]
+- **Twitter:** [https://x.com/JatinGarg1090]
+
+---
+
+## 🎨 Fun Facts
+- I enjoy solving coding challenges on LeetCode/CodeChef
+- Coffee and code are my fuel ☕💻
+- Always excited to collaborate on interesting projects!
+
+---
+
+⭐ *Feel free to explore my repositories and don't hesitate to reach out if you'd like to collaborate!*
