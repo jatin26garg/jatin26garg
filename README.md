@@ -1,7 +1,7 @@
 # Hi there 👋 I'm Jatin Garg
 
 ## 🎓 About Me
-I'm a **B.Tech 2nd year student** at **Thapar Institute of Technology**, passionate about technology and problem-solving. I'm currently exploring full-stack development, data structures, Agentic-Ai and open-source contributions.
+I'm a **B.Tech 2nd year CSE student** at **Thapar Institute of Technology**, passionate about technology and problem-solving. I'm currently exploring full-stack development, data structures, Agentic-Ai and open-source contributions.
 
 ---
 
