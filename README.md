@@ -17,7 +17,6 @@ I'm a **B.Tech 2nd year CSE student** at **Thapar Institute of Technology**, pas
 - **RAG Technology:** Vector Databases , Embeddings , chunking
 - **PDF Processing:** PyPDF2, pdfplumber, LangChain Document Loaders
 - **Database:** chromaDb, Qdrant
-- 
 ### Full Stack Development
 Frontend: React, HTML5,  Tailwind CSS, Redux, Context API
 Backend: Node.js, Express.js, FastAPI, Next.js
