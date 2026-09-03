@@ -13,7 +13,7 @@ I'm a **B.Tech 2nd year CSE student** at **Thapar Institute of Technology**, pas
 - **Databases:** SQL, MongoDB, chromaDb, Qdrant
 
 ### Agentic-Ai & Backend
-- **LLM Frameworks:** LangChain, LLMs (OpenAI, Claude, Hugging Face, ollama)
+- **LLM Frameworks:** LangChain, LLMs (OpenAI, Claude, Hugging Face, ollama QWEN3-8B)
 - **RAG Technology:** Vector Databases , Embeddings , chunking
 - **PDF Processing:** PyPDF2, pdfplumber, LangChain Document Loaders
 - **Database:** chromaDb, Qdrant
