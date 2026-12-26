@@ -54,6 +54,7 @@ WEBSOCKETS, WEBRTC
 ## 📫 Get in Touch
 - **Email:** jatin26garg@gmail.com
 - **LinkedIn:** www.linkedin.com/in/jatin-garg-8b464a379
+- **X:** https://x.com/JatinGarg1090
 
 
 ---
