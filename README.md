@@ -37,7 +37,7 @@ WEBSOCKETS, WEBRTC
 - 🌐 Building web projects with React and Node.js
 - 🔗 Contributing to open-source projects
 - 💡 Learning full-stack development
-- Building RAG applications
+
 
 ---
 
